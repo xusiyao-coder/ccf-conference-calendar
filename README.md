@@ -7,17 +7,17 @@
 
 ## macOS
 macOS 13+、Xcode Command Line Tools、Python3。克隆仓库后：
-\`\`\`bash
+```bash
 bash build.sh
 open "build/CCF 会议日历.app"
-\`\`\`
+```
 同时构建 Apple 芯片与 Intel 架构，本机签名，未公证。首次使用请点击「更新日期」联网获取当前数据。仓库不复制完整第三方 RSS 存档，默认附空日期快照，目录仍可离线搜索；日期抓取后本地存储。网页直接打开 web/index.html 可预览目录，但联网更新需桌面宿主。
 
 ## Windows
 Windows 10/11 x64，Go 1.26、Microsoft Edge WebView2 Runtime。在 windows/app 运行：
-\`\`\`powershell
+```powershell
 go build -ldflags='-H=windowsgui' -o ../payload/CCFCalendar.exe .
-\`\`\`
+```
 将仓库根目录的 web 文件夹复制到 windows/payload/web，运行 CCFCalendar.exe。该仓库不分发原始安装器、WebView2 DLL 或编译文件。Windows 源代码亦提供；实机请自行构建验证。
 
 ## 数据来源
